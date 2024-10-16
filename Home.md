@@ -1,4 +1,4 @@
-![Schermafbeelding 2024-10-15 222918](https://github.com/user-attachments/assets/d1ac7819-03ee-4f26-8a13-41d34a877048)
+``![Schermafbeelding 2024-10-15 222918](https://github.com/user-attachments/assets/d1ac7819-03ee-4f26-8a13-41d34a877048)
 
 # problemen 
 
@@ -14,7 +14,7 @@ Oplossing: je kunt de juiste ARIA-attributen toepassen op semantische HTML-eleme
 dit zijn mogelijkheden om de leesbaarheid van je content te verbeteren
 
 # Namen en Labels 
-- <frame> of <iframe>-elementen hebben geen titel
+- ``<frame> of <iframe>-elementen hebben geen titel
 Oplossing: voeg een title toe aan je iframe, 
 
 - Links hebben geen herkenbare naam
