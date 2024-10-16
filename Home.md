@@ -84,6 +84,9 @@ Begin met het testen van de website met je keyboard, zoals beschreven in het art
 - wanneer ik door de site tab word er overal goed op gereageerd alleen wanneer ik bijv. op shift tab druk dan word ik naar de footer van de site verwezen inplaats van terug verwezen 
 
 Test de website met een screen reader, zoals beschreven in het artikel, “How To Do an Accessibility Review”.
-- ik weet niet of ik het verkeerd doe maar ik kan de functie voice over niet krijgen waardoor ik de test niet kan doen of de site ondersteund dit niet 
+- De screenreader op de website was best goed alleen ik hoorde bij de artikelen vaak de artikelen dubbel en soms werd er ook de link bij een artikel genoemd door de screenreader kwam ik ook tot het besef dat er best veel onnodige en nutteloze tekst op de website is vermeld waar de screenreader ook doorheen gaat 
 
+Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel “How To Do an Accessibility Review”.
+
+- ik probeer de headings en land
 
